@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+  height: 100vh;
+  background: linear-gradient(to bottom, #6071A7,#492F6B);
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+.app * {
+  position: relative;
+  z-index: 1;
+}
+.app::before {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(255,255,0,0.5), transparent);
+  filter:blur(80px);
+  z-index: 0;
+}
+
+
+.moods {
+  display:flex;
+  gap: 35px;
+  margin: 20px 0;
+}
+
+.mood {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  border-radius: 12px;
+  transition: all 0.2s;
+}
+
+.mood:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.mood.selected {
+  background: rgba(255,255,255,0.2);
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+.emoji {
+  font-size: 40px;
+}
+h1 {
+  font-size: 36px;
+  text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+textarea {
+  width: 250px;
+  height: 120px;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  margin: 15px 0;
+}
+button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: pink;
+  cursor: pointer;
+  margin: 4px;
+}
+
+button.back {
+  background-color: #888;
+  color: white;
+}
+
+.entries {
+  margin-top: 20px;
+  width: 90%;
+  max-width: 450px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 12px;
+  text-align: left;
+}
+
+.entries h3 { margin-top: 0; }
+
+.entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  padding: 8px 0;
+}
+
+.entry p { margin: 2px 0; }
